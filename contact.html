@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Savanna Bites - Make reservations, inquiries, or find our location in Nairobi.">
+    <title>Contact Us | Savanna Bites Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">🍴 Savanna Bites</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">☰</div>
+        </div>
+    </nav>
+
+    <!-- Contact Header -->
+    <div class="page-header contact-header">
+        <div class="page-header-content">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you</p>
+        </div>
+    </div>
+
+    <!-- Contact Info Section -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Visit Us</h3>
+                    <p>Westlands Road, Nairobi</p>
+                    <p>Next to Sarit Centre</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Call Us</h3>
+                    <p><a href="tel:+254798532947">+254 798 532 947</a></p>
+                    <p><a href="tel:+254712345678">+254 712 345 678</a></p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email Us</h3>
+                    <p><a href="mailto:info@savannabites.com">info@savannabites.com</a></p>
+                    <p><a href="mailto:reservations@savannabites.com">reservations@savannabites.com</a></p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Opening Hours</h3>
+                    <p>Mon-Fri: 11am - 10pm</p>
+                    <p>Sat-Sun: 10am - 11pm</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Form & Map -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-map-grid">
+                <!-- Reservation Form -->
+                <div class="reservation-form">
+                    <h2>Make a Reservation</h2>
+                    <p>Book your table online. We'll confirm within 30 minutes.</p>
+                    
+                    <form id="reservationForm" action="#" method="POST">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Your Phone Number" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                            <div class="form-group">
+                                <select id="guests" name="guests" required>
+                                    <option value="">Guests</option>
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5">5 People</option>
+                                    <option value="6">6+ People</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" placeholder="Special requests or questions?"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">Book a Table →</button>
+                    </form>
+                    
+                    <div id="formMessage" style="margin-top: 1rem; text-align: center;"></div>
+                </div>
+                
+                <!-- Google Map -->
+                <div class="map-container">
+                    <h2>Find Us</h2>
+                    <div class="map">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.876!2d36.8047!3d-1.2637!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f174bf2fcd7f7%3A0x1b2b4c5d6e7f8a9b!2sWestlands%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1699999999999!5m2!1sen!2ske" 
+                            width="100%" 
+                            height="300" 
+                            style="border:0; border-radius: 10px;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                    <div class="map-note">
+                        <p><i class="fas fa-parking"></i> Free parking available</p>
+                        <p><i class="fas fa-wheelchair"></i> Wheelchair accessible</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Do you accept walk-ins?</h3>
+                    <p>Yes, walk-ins are welcome. However, reservations are recommended during peak hours (Fri-Sun, 7pm-9pm).</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you cater for private events?</h3>
+                    <p>Yes! We have a private dining area that can accommodate up to 50 guests. Contact us for custom menus and pricing.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you offer delivery?</h3>
+                    <p>Yes, we deliver through Uber Eats and Bolt Food. Coming soon to Glovo.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you accommodate dietary restrictions?</h3>
+                    <p>Absolutely. We offer vegetarian, vegan, and gluten-free options. Please inform us when booking.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Savanna Bites</h3>
+                    <p>Authentic African & Continental Cuisine</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="menu.html">Menu</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2025 Savanna Bites. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
