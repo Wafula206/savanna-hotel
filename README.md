@@ -79,7 +79,7 @@ text
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/Wafula206/restaurant-website-sample.git
+   git clone https://github.com/Wafula206/savanna-hotel.git
 Customize for the restaurant
 
 Change restaurant name and logo
